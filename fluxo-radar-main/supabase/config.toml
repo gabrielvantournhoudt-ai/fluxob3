@@ -1,0 +1,4 @@
+project_id = "xyolmakqjhglzwnohjjk"
+
+[functions.fetch-ewz-data]
+verify_jwt = false
